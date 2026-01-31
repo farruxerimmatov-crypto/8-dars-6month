@@ -8,7 +8,7 @@
 // console.log(10);
 // console.log("hello");
 
-// // //
+// 1.1
 
 // function firstElement<T>(arr: T[]): T | undefined {
 //   return arr[0];
@@ -21,7 +21,7 @@
 // const words = ["salom", "dunyo"];
 // console.log( firstElement(words));
    
-// // //
+// 1.2
 
 // function lastElement<T>(arr: T[]): T | undefined {
 //   return arr[arr.length-1];
@@ -35,7 +35,7 @@
 // console.log( lastElement(words));
    
 
-// // //
+// 1.3
 
 // interface KeyValue<a, b> {
 //   key: a;
@@ -47,7 +47,7 @@
 //   value: "Salom"
 // };
 
-// // //
+// 1.4
 
 // function getLength<T extends { length: number }>(value: T): number {
 //   return value.length;
@@ -58,7 +58,7 @@
 // console.log(getLength({ length: 10 }));   
 
 
-// // //
+// 1.5
 
 // function minValue(arr: number[]): number | undefined {
 //   return arr.length === 0 ? undefined : Math.min(...arr);
@@ -83,7 +83,7 @@
 
 // console.log(merged) 
 
-// // //
+// 2.1
 
 // function sortArray<T extends number | string>(arr: T[]): T[] {
 //   return [...arr].sort((a, b) => {
@@ -96,7 +96,7 @@
 
 // console.log(sortArray([3, 1, 4, 2])); 
 
-// // //
+// 2.2
 
 // interface Repository<T> {
 //   create(item: T): void;
@@ -144,7 +144,7 @@
 
 // console.log(userRepo.getAll());
 
-// // //
+// 2.3
 
 // class ArrayManager<T> {
 //   private items: T[] = [];
@@ -174,7 +174,7 @@
 // numManager.add(20);
 // console.log(numManager.getLength()); 
 
-// // // 
+// 2.4
 
 // function identity<T extends number | string>(value: T): T {
 //   return value;
@@ -183,7 +183,7 @@
 // console.log(identity(42));      
 // console.log(identity("Salom")); 
 
-// // //
+// 2.5
 
 // function arrfunc<T>(arr: T[]): T[] {
 //   return Array.from(new Set(arr));
@@ -192,7 +192,7 @@
 // console.log(arrfunc([1, 2, 2, 3, 4, 4, 5]));
 
 
-// // //
+// 2.6
 
 // class KeyValueStore<K, V> {
 //   private store: Map<K, V> = new Map();
@@ -215,7 +215,7 @@
 // store1.add(2, "Vali");
 // console.log(store1.get(1)); 
 
-// // //
+// 2.7
 
 // class Stack<T> {
 //   private items: T[] = [];
@@ -264,7 +264,7 @@
 // console.log(stack.peek()); 
 // console.log(stack.isEmpty());
 
-// // //
+// 2.8
 
 // function groupBy<T, K extends keyof any>(
 //   array: T[],
@@ -290,7 +290,7 @@
 // const groupedByName = groupBy(users, user => user.name);
 // console.log(groupedByName);
 
-// // //
+// 2.9
 // function mergeKeyValue<K1 extends keyof any, V1, K2 extends keyof any, V2>(
 //   obj1: Record<K1, V1>,
 //   obj2: Record<K2, V2>
